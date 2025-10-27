@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Reporte - Reporte Día 2024-08-08</title>
+<style>
+body {font-family:Segoe UI, Arial, sans-serif;background:#f6f8fb;margin:0}
+.container{max-width:1200px;margin:0 auto;padding:20px}
+.card{background:#fff;margin:16px 0;padding:20px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+</style>
+<style>
+.kpi{display:grid;gap:22px}
+@media(min-width:720px){.kpi{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.kpi{grid-template-columns:repeat(5,1fr)}}
+.kpi .item{border-radius:18px;background:#fff;box-shadow:0 10px 30px rgba(16,24,40,.06), 0 2px 6px rgba(16,24,40,.04);
+           padding:28px 18px;text-align:center;border:1px solid #eef1f6}
+.kpi .value{font-weight:800;font-size:2.4rem;line-height:1;margin-bottom:6px}
+.kpi .label{font-size:.95rem;color:#637083}
+.kpi .blue .value{color:#2D7EF7}
+.kpi .orange .value{color:#EF7C2B}
+.kpi .green .value{color:#25B26E}
+.kpi .slate .value{color:#475467}
+.kpi .black .value{color:#111827}
+.badge-ok{color:#2ecc71;font-weight:bold}
+.badge-warn{color:#e74c3c;font-weight:bold}
+.notice{background:#fff3cd;border:1px solid #ffeeba;border-radius:12px;padding:14px 16px;margin:10px 0;color:#856404}
+.notice h3{margin:0 0 6px 0}
+</style>
+</head><body><div class="container">
+<div class="card"><h1 style="margin:0">Reporte Día 2024-08-08</h1>
+<p style="margin:.25rem 0">Generado: 27/10/2025 01:01</p>
+<p style="margin:.25rem 0"><strong>Método:</strong> Heurística incremental k (minimiza nº de vehículos y respeta horizonte)</p>
+<p style="margin:.25rem 0"><em>Se van llenando vans por inserción voraz y se sube k hasta cubrir a todos.</em></p>
+<p style="margin:.25rem 0"><em>Tiempos ×1.55</em></p>
+
+<div class="notice">
+  <h3>Restricción de autopistas</h3>
+  <p>No fue necesario levantar la restricción en ningún tramo operativo.</p>
+</div>
+
+<div class='card'><h2 style="margin-top:0">Tiempos de ejecución</h2><p><strong>Heurística MIN-VEHÍCULOS:</strong> 2.54 s</p><p><strong>Vehículos mínimos encontrados:</strong> 19</p><p><strong>Horizonte:</strong> 60.0 min (sesgo ×1.55)</p></div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Resumen</h2>
+  <div class="kpi">
+    <div class="item blue"><div class="value">72</div><div class="label">Trabajadores</div></div>
+    <div class="item orange"><div class="value">19</div><div class="label">Vehículos usados</div></div>
+    <div class="item green"><div class="value">51.4%</div><div class="label">Eficiencia global</div></div>
+    <div class="item slate"><div class="value">488.7 km</div><div class="label">Distancia total</div></div>
+    <div class="item black"><div class="value">$475.000</div><div class="label">Costo Total</div></div>
+  </div>
+</div>
+
+<div class="card"><h2 style="margin-top:0">Mapa</h2>
+<iframe src="mapa_2025-10-27_00-57-12.html" width="100%" height="520" frameborder="0"></iframe></div>
+
+<div class="card">
+  <h2 style="margin-top:0">Tabla de desempeño por vehículo</h2>
+  
+<table style="width:100%; border-collapse:collapse">
+  <thead>
+    <tr>
+      <th style="border-bottom:2px solid #eee; padding:8px; text-align:center">Vehículo</th>
+      <th style="border-bottom:2px solid #eee; padding:8px; text-align:center">Capacidad</th>
+      <th style="border-bottom:2px solid #eee; padding:8px; text-align:center">Personas</th>
+      <th style="border-bottom:2px solid #eee; padding:8px; text-align:center">Eficiencia</th>
+    </tr>
+  </thead>
+  <tbody><tr><td style='text-align:center'>V146</td><td style='text-align:center'>8</td><td style='text-align:center'>8</td><td style='text-align:center'>100.0%</td></tr><tr><td style='text-align:center'>V205</td><td style='text-align:center'>8</td><td style='text-align:center'>5</td><td style='text-align:center'>62.5%</td></tr><tr><td style='text-align:center'>V233</td><td style='text-align:center'>8</td><td style='text-align:center'>6</td><td style='text-align:center'>75.0%</td></tr><tr><td style='text-align:center'>V299</td><td style='text-align:center'>8</td><td style='text-align:center'>5</td><td style='text-align:center'>62.5%</td></tr><tr><td style='text-align:center'>V300</td><td style='text-align:center'>8</td><td style='text-align:center'>8</td><td style='text-align:center'>100.0%</td></tr><tr><td style='text-align:center'>V396</td><td style='text-align:center'>8</td><td style='text-align:center'>2</td><td style='text-align:center'>25.0%</td></tr><tr><td style='text-align:center'>V397</td><td style='text-align:center'>8</td><td style='text-align:center'>7</td><td style='text-align:center'>87.5%</td></tr><tr><td style='text-align:center'>V408</td><td style='text-align:center'>8</td><td style='text-align:center'>2</td><td style='text-align:center'>25.0%</td></tr><tr><td style='text-align:center'>V443</td><td style='text-align:center'>8</td><td style='text-align:center'>5</td><td style='text-align:center'>62.5%</td></tr><tr><td style='text-align:center'>V459</td><td style='text-align:center'>8</td><td style='text-align:center'>5</td><td style='text-align:center'>62.5%</td></tr><tr><td style='text-align:center'>V474</td><td style='text-align:center'>8</td><td style='text-align:center'>2</td><td style='text-align:center'>25.0%</td></tr><tr><td style='text-align:center'>V480</td><td style='text-align:center'>8</td><td style='text-align:center'>5</td><td style='text-align:center'>62.5%</td></tr><tr><td style='text-align:center'>V510</td><td style='text-align:center'>8</td><td style='text-align:center'>2</td><td style='text-align:center'>25.0%</td></tr><tr><td style='text-align:center'>V265</td><td style='text-align:center'>6</td><td style='text-align:center'>3</td><td style='text-align:center'>50.0%</td></tr><tr><td style='text-align:center'>V403</td><td style='text-align:center'>6</td><td style='text-align:center'>1</td><td style='text-align:center'>16.7%</td></tr><tr><td style='text-align:center'>V448</td><td style='text-align:center'>6</td><td style='text-align:center'>2</td><td style='text-align:center'>33.3%</td></tr><tr><td style='text-align:center'>V457</td><td style='text-align:center'>6</td><td style='text-align:center'>2</td><td style='text-align:center'>33.3%</td></tr><tr><td style='text-align:center'>V470</td><td style='text-align:center'>6</td><td style='text-align:center'>1</td><td style='text-align:center'>16.7%</td></tr><tr><td style='text-align:center'>V502</td><td style='text-align:center'>6</td><td style='text-align:center'>1</td><td style='text-align:center'>16.7%</td></tr></tbody>
+</table>
+
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Tiempo por vehículo (min)</h2>
+  <img src="dashboard_2025-10-27_00-57-12.png" alt="Dashboard tiempos por vehículo" style="width:100%;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.06)">
+</div>
+
+<div class="card"><h2 style="margin-top:0">Detalle por vehículo</h2>
+
+<div class="card" style="border-left:6px solid #1f77b4">
+<h3 style="margin:0">🚌 V146 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 8 | <strong>Estaciones:</strong> TRINIDAD L4 → ROJAS MAGALLANES L4 → VICENTE VALDES L4 → VICUÑA MACKENNA L4</p>
+<p><strong>Tiempo:</strong> 45.9 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 23.5 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: PLACENCIA CA¥IO CHRISTIAN DAVID (RIO PANGAL N-1796, SAN BERNARDO) — t: <strong>0.0 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 2: CISTERNAS BARRA JOSE MARCOS (Bartolomé Diaz 743, SAN BERNARDO) — t: <strong>2.6 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 3: RAMIREZ SALAS INGRID (SAN FLORENCIO 12097, EL BOSQUE) — t: <strong>7.6 min</strong> — Metro: TRINIDAD L4</li><li>Parada 4: SEPULVEDA REYES RAYEN TANIA (TRINIDAD RAMIREZ N-0217, LA CISTERNA) — t: <strong>14.9 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 5: RIOS SEPULVEDA KRISHNA MILLARAY (PUELCHE N-1805, SAN RAMON) — t: <strong>23.1 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 6: NAVARRO NAJERA JAVIERA (Canto general # 0284, LA GRANJA) — t: <strong>27.1 min</strong> — Metro: ROJAS MAGALLANES L4</li><li>Parada 7: ROMAN VARGAS CECILIA MABEL (PSJE PUNITAQUI N-10529, LA GRANJA) — t: <strong>30.6 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 8: REYES VILCHES GENESIS SOLANGE (ISLA SAN FELIX 0752, LA GRANJA) — t: <strong>33.5 min</strong> — Metro: VICUÑA MACKENNA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>TRINIDAD L4</strong> — t: <strong>38.8 min</strong></li><li>Metro 2: <strong>ROJAS MAGALLANES L4</strong> — t: <strong>41.5 min</strong></li><li>Metro 3: <strong>VICENTE VALDES L4</strong> — t: <strong>43.8 min</strong></li><li>Metro 4: <strong>VICUÑA MACKENNA L4</strong> — t: <strong>45.9 min</strong></li></ul>
+<iframe src="mapa_V146_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #aec7e8">
+<h3 style="margin:0">🚌 V205 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 5 | <strong>Estaciones:</strong> ESTACION CENTRAL L1 → TOBALABA L4 → CRISTOBAL COLON L4</p>
+<p><strong>Tiempo:</strong> 54.7 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 29.0 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: CASTRO BUGUE¥O BRYAN NICOLAS (EL ARRAYAN 116, QUILICURA) — t: <strong>0.0 min</strong> — Metro: ESTACION CENTRAL L1</li><li>Parada 2: VALLEJOS TEJO NICOLE ANDREA (Pedro Fontova 4448, CONCHALI) — t: <strong>10.9 min</strong> — Metro: CRISTOBAL COLON L4</li><li>Parada 3: BARRIENTOS CARILLANCA MARCIA ELIZABETH (PADRE ANDRES VIVERO 2903 A, RECOLETA) — t: <strong>17.1 min</strong> — Metro: TOBALABA L4</li><li>Parada 4: COPPIA ARAYA KENDRA ANASTASSIA (GENERAL MACKENNA N-1260, SANTIAGO-CENTRO) — t: <strong>26.2 min</strong> — Metro: ESTACION CENTRAL L1</li><li>Parada 5: ADA BELEN MIRANDA ACEVEDO (PADRE ALONSO DE OVALLE N-1351, SANIAGO-CENTRO) — t: <strong>29.6 min</strong> — Metro: TOBALABA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>ESTACION CENTRAL L1</strong> — t: <strong>34.9 min</strong></li><li>Metro 2: <strong>TOBALABA L4</strong> — t: <strong>52.3 min</strong></li><li>Metro 3: <strong>CRISTOBAL COLON L4</strong> — t: <strong>54.7 min</strong></li></ul>
+<iframe src="mapa_V205_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #ff7f0e">
+<h3 style="margin:0">🚌 V233 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 6 | <strong>Estaciones:</strong> MACUL L4 → VICUÑA MACKENNA L4 → QUILIN L4 → PLAZA EGAÑA L4 → CRISTOBAL COLON L4 → TOBALABA L4</p>
+<p><strong>Tiempo:</strong> 56.2 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 29.3 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: PARRA SANCHEZ YASNA CECILIA (Los Picachos 1458, PEÑALOLEN) — t: <strong>0.0 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 2: VASQUEZ VILLANUEVA LUIS ANTONIO (Quebrada de Camarones 1057, Peñalolén) — t: <strong>2.0 min</strong> — Metro: QUILIN L4</li><li>Parada 3: SANHUEZA MU¥OZ GICELLA ESTEFANNIA (calle amanecer #1868, PEÑALOLEN) — t: <strong>4.3 min</strong> — Metro: TOBALABA L4</li><li>Parada 4: IAN FRANCISCO ROJAS FARIAS (CERRO LA CAMPANA N-3302, PEÑALOLEN) — t: <strong>8.9 min</strong> — Metro: CRISTOBAL COLON L4</li><li>Parada 5: PERDOMO ARAUJO YOLIMAR (las primulas 1884, LA FLORIDA) — t: <strong>22.0 min</strong> — Metro: PLAZA EGAÑA L4</li><li>Parada 6: CORTES CORTES PABLO SEBASTIAN (Los Lingues N-4731, Peñalolén) — t: <strong>25.1 min</strong> — Metro: MACUL L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>MACUL L4</strong> — t: <strong>26.7 min</strong></li><li>Metro 2: <strong>VICUÑA MACKENNA L4</strong> — t: <strong>29.5 min</strong></li><li>Metro 3: <strong>QUILIN L4</strong> — t: <strong>37.8 min</strong></li><li>Metro 4: <strong>PLAZA EGAÑA L4</strong> — t: <strong>46.8 min</strong></li><li>Metro 5: <strong>CRISTOBAL COLON L4</strong> — t: <strong>53.8 min</strong></li><li>Metro 6: <strong>TOBALABA L4</strong> — t: <strong>56.2 min</strong></li></ul>
+<iframe src="mapa_V233_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #2ca02c">
+<h3 style="margin:0">🚌 V299 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 5 | <strong>Estaciones:</strong> LOS PRESIDENTES L4 → PRINCIPE DE GALES L4 → TOBALABA L4</p>
+<p><strong>Tiempo:</strong> 54.5 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 28.5 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: QUEZADA MONTOYA SOPHIA SCARLETH ESPE (Rio itata 1068, La Granja) — t: <strong>0.0 min</strong> — Metro: TOBALABA L4</li><li>Parada 2: CARISTHENE ESTHERE LINDA (Salvador San Fuente # 10884 santo tomas 8., LA pintana) — t: <strong>3.0 min</strong> — Metro: PRINCIPE DE GALES L4</li><li>Parada 3: CLAUDINA DURAN FUENTES (Cantares #10650, LA PINTANA) — t: <strong>7.8 min</strong> — Metro: TOBALABA L4</li><li>Parada 4: RIVEROS POBLETE INGRID FABIOLA (JUAN LUIS SANFUENTE N-9127, SAN RAMON) — t: <strong>13.0 min</strong> — Metro: LOS PRESIDENTES L4</li><li>Parada 5: VECCHI GONZALEZ ROSA YAZMIN (Sebastopol 481, San Joaquín) — t: <strong>20.5 min</strong> — Metro: TOBALABA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>LOS PRESIDENTES L4</strong> — t: <strong>37.2 min</strong></li><li>Metro 2: <strong>PRINCIPE DE GALES L4</strong> — t: <strong>47.8 min</strong></li><li>Metro 3: <strong>TOBALABA L4</strong> — t: <strong>54.5 min</strong></li></ul>
+<iframe src="mapa_V299_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #98df8a">
+<h3 style="margin:0">🚌 V300 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 8 | <strong>Estaciones:</strong> ELISA CORREA L4 → VICENTE VALDES L4 → VICUÑA MACKENNA L4</p>
+<p><strong>Tiempo:</strong> 47.4 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 24.8 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: VELASQUEZ SERRANO SEBASTIAN DAVID (PEDRO CORDOVA N-3917, PUENTE ALTO) — t: <strong>0.0 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 2: MUÑOZ VERA SOLEDAD (RIO COLINA 566, PUENTE ALTO) — t: <strong>1.5 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 3: GRETSELL LAURA GOLEAS BOLOMEY (DEL PAÑOLERO #506, PUENTE ALTO) — t: <strong>6.1 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 4: CAROLINE ELIANA SANHUEZA LOPEZ (ESTACION CHIRRE N-0334, PUENTE ALTO) — t: <strong>7.5 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 5: DIAZ PIZARRO HENRY ESTEBAN (Pasaje estación parga 3210 villa ferroviaria, PUENTE ALTO) — t: <strong>8.0 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 6: NU¥EZ ANABALON GIAN GUSTAVO (Ramón barros luco 622, PUENTE ALTO) — t: <strong>15.4 min</strong> — Metro: ELISA CORREA L4</li><li>Parada 7: MEDINA VENEGAS DIEGO BENJAMIN (AV TOME N-646 DEPTO 314, PUENTE ALTO) — t: <strong>22.9 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 8: ARAVENA BRIONES ERIKA (JOAQUIN TOCORNAL 11532, ESQU DIEGO PORTALES, LA FLORIDA) — t: <strong>33.8 min</strong> — Metro: VICUÑA MACKENNA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>ELISA CORREA L4</strong> — t: <strong>35.9 min</strong></li><li>Metro 2: <strong>VICENTE VALDES L4</strong> — t: <strong>45.4 min</strong></li><li>Metro 3: <strong>VICUÑA MACKENNA L4</strong> — t: <strong>47.4 min</strong></li></ul>
+<iframe src="mapa_V300_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #d62728">
+<h3 style="margin:0">🚌 V396 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> TOBALABA L4 → LOS ORIENTALES L4</p>
+<p><strong>Tiempo:</strong> 57.7 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 31.2 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: OSTOS ALVAREZ VANESSA ROSSANA (PEDRO RIVEROS 1583, QUILICURA) — t: <strong>0.0 min</strong> — Metro: TOBALABA L4</li><li>Parada 2: NAHUEL PAREDES MARIA MAGDALENA (TORO MAZOTTE N-787, ESTACION-CENTRAL) — t: <strong>26.8 min</strong> — Metro: LOS ORIENTALES L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>TOBALABA L4</strong> — t: <strong>46.3 min</strong></li><li>Metro 2: <strong>LOS ORIENTALES L4</strong> — t: <strong>57.7 min</strong></li></ul>
+<iframe src="mapa_V396_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #ff9896">
+<h3 style="margin:0">🚌 V397 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 7 | <strong>Estaciones:</strong> LOS QUILLAYES L4 → PROTECTORA DE LA INFANCIA L4 → LAS MERCEDES L4 → PLAZA PUENTE ALTO L4</p>
+<p><strong>Tiempo:</strong> 52.8 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 27.7 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: IVAN PATRICIO ANDRADE MARDONES (Sebastopol #297, SAN JOAQUIN) — t: <strong>0.0 min</strong> — Metro: LOS QUILLAYES L4</li><li>Parada 2: VARGAS CONCHA JAVIERA FRANCISCA (LATINOAMERICA 6241, SAN JOAQUIN) — t: <strong>0.7 min</strong> — Metro: PLAZA PUENTE ALTO L4</li><li>Parada 3: LILLO DIAZ CRISTIAN ANDRES (AV-SANTA ROSA N-8088, LA GRANJA) — t: <strong>6.6 min</strong> — Metro: LAS MERCEDES L4</li><li>Parada 4: IGOR GALLEGOS INGRID MARGOTH (EMILIANO FIGUEROA N-9424, SAM RAMON) — t: <strong>12.4 min</strong> — Metro: PLAZA PUENTE ALTO L4</li><li>Parada 5: Ruth Norambuena (Pasaje San lucio1 1852, EL BOSQUE) — t: <strong>21.3 min</strong> — Metro: LOS QUILLAYES L4</li><li>Parada 6: MATAMALA AVILA JOVINA DEL CARMEN (General Silva 12693 valle del sol., EL BOSQUE) — t: <strong>23.5 min</strong> — Metro: PLAZA PUENTE ALTO L4</li><li>Parada 7: GATICA MANZANO EDGARDO MAURICIO (Rio vergara 961,, LA GRANJA) — t: <strong>35.5 min</strong> — Metro: PROTECTORA DE LA INFANCIA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>LOS QUILLAYES L4</strong> — t: <strong>42.4 min</strong></li><li>Metro 2: <strong>PROTECTORA DE LA INFANCIA L4</strong> — t: <strong>48.5 min</strong></li><li>Metro 3: <strong>LAS MERCEDES L4</strong> — t: <strong>51.3 min</strong></li><li>Metro 4: <strong>PLAZA PUENTE ALTO L4</strong> — t: <strong>52.8 min</strong></li></ul>
+<iframe src="mapa_V397_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #c5b0d5">
+<h3 style="margin:0">🚌 V408 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> MACUL L4 → TOBALABA L4</p>
+<p><strong>Tiempo:</strong> 51.6 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 27.5 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: OLIVARES REYES LUZ MERY (Isla La Torre N-3177, La Pintana) — t: <strong>0.0 min</strong> — Metro: TOBALABA L4</li><li>Parada 2: ISLA ISLA NANCY DEL CARMEN (PSJE RIO IMPERIAL N-3795, SAN JOAQUIN) — t: <strong>24.0 min</strong> — Metro: MACUL L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>MACUL L4</strong> — t: <strong>31.1 min</strong></li><li>Metro 2: <strong>TOBALABA L4</strong> — t: <strong>51.6 min</strong></li></ul>
+<iframe src="mapa_V408_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #8c564b">
+<h3 style="margin:0">🚌 V443 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 5 | <strong>Estaciones:</strong> VICUÑA MACKENNA L4 → VICENTE VALDES L4 → HOSPITAL SOTERO DEL RÍO L4</p>
+<p><strong>Tiempo:</strong> 56.7 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 30.3 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: VALDES FUENTES VICTORIA DEL CARMEN (MARTINEZ DE ROZAS 3984, QUINTA NORMAL) — t: <strong>0.0 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 2: PINILLA CANIU JAIRO (CAMINO LOYOLA N-5562, LO PRADO) — t: <strong>4.6 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 3: FLORES QUIJADA BELEN ALEJANDRA (BOMBERO OSSANDON N-3251, PEDRO AGUIRRE CERDA) — t: <strong>20.3 min</strong> — Metro: VICUÑA MACKENNA L4</li><li>Parada 4: HERNANDEZ LINGUE JOYCE FRANCISCA (Alvarez de Toledo 1020, SAN MIGUEL) — t: <strong>27.6 min</strong> — Metro: HOSPITAL SOTERO DEL RÍO L4</li><li>Parada 5: ALEGRIA CAMPOS LUCAS MARTIN (CALLE TOKIO N-6750, LA FLORIDA) — t: <strong>41.7 min</strong> — Metro: HOSPITAL SOTERO DEL RÍO L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>VICUÑA MACKENNA L4</strong> — t: <strong>43.1 min</strong></li><li>Metro 2: <strong>VICENTE VALDES L4</strong> — t: <strong>45.3 min</strong></li><li>Metro 3: <strong>HOSPITAL SOTERO DEL RÍO L4</strong> — t: <strong>56.7 min</strong></li></ul>
+<iframe src="mapa_V443_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #f7b6d2">
+<h3 style="margin:0">🚌 V459 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 5 | <strong>Estaciones:</strong> VICENTE VALDES L4 → GRECIA L4 → PLAZA EGAÑA L4 → PRINCIPE DE GALES L4</p>
+<p><strong>Tiempo:</strong> 59.6 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 31.3 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: QUIÑONES CAMPOS TERESA ANDREA (SANTIAGO MACLEAN 0479, SAN BERNARDO) — t: <strong>0.0 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 2: FELIPE GUSTAVO GUTIERREZ BALBONTIN (PUERTO GROSSE N-0859, SAN BERNARDO) — t: <strong>7.3 min</strong> — Metro: VICENTE VALDES L4</li><li>Parada 3: VERGARA BASTIAN CAMILO EDUARDO (PASAJE 6 N-1083, SAN BERNARDO) — t: <strong>8.4 min</strong> — Metro: PLAZA EGAÑA L4</li><li>Parada 4: FERNANDEZ PEREZ FLORENCIA FRANCISCA (Pasaje Río Baker #1328, San Bernardo) — t: <strong>12.6 min</strong> — Metro: GRECIA L4</li><li>Parada 5: SUAZO HIDALGO MARIA (SANTA CAROLINA N-1370, SAN BERNARDO) — t: <strong>14.3 min</strong> — Metro: PRINCIPE DE GALES L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>VICENTE VALDES L4</strong> — t: <strong>37.7 min</strong></li><li>Metro 2: <strong>GRECIA L4</strong> — t: <strong>52.1 min</strong></li><li>Metro 3: <strong>PLAZA EGAÑA L4</strong> — t: <strong>56.1 min</strong></li><li>Metro 4: <strong>PRINCIPE DE GALES L4</strong> — t: <strong>59.6 min</strong></li></ul>
+<iframe src="mapa_V459_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #c7c7c7">
+<h3 style="margin:0">🚌 V474 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> TOBALABA L4 → FRANCISCO BILBAO L4</p>
+<p><strong>Tiempo:</strong> 50.8 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 27.0 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: CA¥AS ARROYO BASTIAN IGNACIO (Av Colón Sur 121, San Bernardo) — t: <strong>0.0 min</strong> — Metro: TOBALABA L4</li><li>Parada 2: APABLAZA SEPULVEDA FIDEL FELIX (PASAJE LOS MOLLES 12201, EL BOSQUE) — t: <strong>7.8 min</strong> — Metro: FRANCISCO BILBAO L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>TOBALABA L4</strong> — t: <strong>46.7 min</strong></li><li>Metro 2: <strong>FRANCISCO BILBAO L4</strong> — t: <strong>50.8 min</strong></li></ul>
+<iframe src="mapa_V474_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #bcbd22">
+<h3 style="margin:0">🚌 V480 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 5 | <strong>Estaciones:</strong> HOSPITAL SOTERO DEL RÍO L4 → LOS PRESIDENTES L4 → GRECIA L4 → SIMON BOLIVAR L4</p>
+<p><strong>Tiempo:</strong> 57.3 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 30.1 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: ESPINOZA ARANEDA RONALD BENJAMIN (Pasaje requinoa 01685, PUENTE ALTO) — t: <strong>0.0 min</strong> — Metro: LOS PRESIDENTES L4</li><li>Parada 2: VASQUEZ RODRIGUEZ SEBASTIAN ALEJANDRO (Pasaje El Trazador N-3460, Puente Alto) — t: <strong>1.8 min</strong> — Metro: GRECIA L4</li><li>Parada 3: AVILA TAPIA MARCIA ELENA (CALLE WEBER 2482, PUENTE ALTO) — t: <strong>5.1 min</strong> — Metro: HOSPITAL SOTERO DEL RÍO L4</li><li>Parada 4: VIVEROS CHANDIA LUIS ANDRES (ESTRELLA POLAR 564, PUENTE ALTO) — t: <strong>7.3 min</strong> — Metro: GRECIA L4</li><li>Parada 5: FERNANDEZ SALDIVIA MILTON ESLABEN (JUAN SEBASTIAN BACH 0477, PUENTE ALTO) — t: <strong>17.2 min</strong> — Metro: SIMON BOLIVAR L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>HOSPITAL SOTERO DEL RÍO L4</strong> — t: <strong>24.6 min</strong></li><li>Metro 2: <strong>LOS PRESIDENTES L4</strong> — t: <strong>47.8 min</strong></li><li>Metro 3: <strong>GRECIA L4</strong> — t: <strong>51.8 min</strong></li><li>Metro 4: <strong>SIMON BOLIVAR L4</strong> — t: <strong>57.3 min</strong></li></ul>
+<iframe src="mapa_V480_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #ff0000">
+<h3 style="margin:0">🚌 V510 — Grande (cap: 8)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> TOBALABA L4</p>
+<p><strong>Tiempo:</strong> 52.2 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 28.0 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: BUSTOS ABELLO VICTOR MATIAS (PASAJE 6 01725, VILLA EL SAUCE, PUENTE ALTO) — t: <strong>0.0 min</strong> — Metro: TOBALABA L4</li><li>Parada 2: JARA VIDAL OLAYA (Pasaje rio Quillen 01434, Puente Alto) — t: <strong>2.0 min</strong> — Metro: TOBALABA L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>TOBALABA L4</strong> — t: <strong>52.2 min</strong></li></ul>
+<iframe src="mapa_V510_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #ffbb78">
+<h3 style="margin:0">🚙 V265 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 3 | <strong>Estaciones:</strong> CERRILLOS L6 → LAS REJAS L1 → ESTACION CENTRAL L1</p>
+<p><strong>Tiempo:</strong> 51.4 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 27.3 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: SILVA SILVA CARLOS ANDRES (Dirección Diego portales 1477, LA FLORIDA) — t: <strong>0.0 min</strong> — Metro: LAS REJAS L1</li><li>Parada 2: ORELLANA CASTILLO DANIEL ENRIQUE (Juan griego 4789, SAN JOAQUIN) — t: <strong>20.1 min</strong> — Metro: ESTACION CENTRAL L1</li><li>Parada 3: REYES BECERRA JAIME ALBERTO (FERNANADO LAZCANO N-1894, PEDRO AGUIRRE CERDA) — t: <strong>29.8 min</strong> — Metro: CERRILLOS L6</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>CERRILLOS L6</strong> — t: <strong>37.6 min</strong></li><li>Metro 2: <strong>LAS REJAS L1</strong> — t: <strong>44.2 min</strong></li><li>Metro 3: <strong>ESTACION CENTRAL L1</strong> — t: <strong>51.4 min</strong></li></ul>
+<iframe src="mapa_V265_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #9467bd">
+<h3 style="margin:0">🚙 V403 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 1 | <strong>Estaciones:</strong> HOSPITAL EL PINO L2</p>
+<p><strong>Tiempo:</strong> 19.7 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 10.6 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: ROMAN VERRUGGIO LUIS ANDRES (vecinal 2480, PAC) — t: <strong>0.0 min</strong> — Metro: HOSPITAL EL PINO L2</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>HOSPITAL EL PINO L2</strong> — t: <strong>19.7 min</strong></li></ul>
+<iframe src="mapa_V403_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #c49c94">
+<h3 style="margin:0">🚙 V448 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> PUDAHUEL L5 → PLAZA DE ARMAS L3</p>
+<p><strong>Tiempo:</strong> 40.5 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 21.2 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: CACERES PALMA LUIS PATRICIO (SENADORA MARIA DE LA CRUZ 3301 DEPTO 103, MAIPU) — t: <strong>0.0 min</strong> — Metro: PUDAHUEL L5</li><li>Parada 2: PRUNEDA SILVA FRANK VALENTIN (JORGE DELANO N-258, MAIPU) — t: <strong>14.3 min</strong> — Metro: PLAZA DE ARMAS L3</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>PUDAHUEL L5</strong> — t: <strong>24.1 min</strong></li><li>Metro 2: <strong>PLAZA DE ARMAS L3</strong> — t: <strong>40.5 min</strong></li></ul>
+<iframe src="mapa_V448_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #e377c2">
+<h3 style="margin:0">🚙 V457 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> SAN JOSE DE LA ESTRELLA L4 → PLAZA PUENTE ALTO L4</p>
+<p><strong>Tiempo:</strong> 40.1 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 21.0 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: GARATE DURAN ANDRES ALEJANDRO (hannover 5271, ÑUÑOA) — t: <strong>0.0 min</strong> — Metro: SAN JOSE DE LA ESTRELLA L4</li><li>Parada 2: LECLERC QUILODRAN MICHELLE PATRICIA (ALEJANDRO SEPULVEDA N-2077, PEÑALOLEN) — t: <strong>6.7 min</strong> — Metro: PLAZA PUENTE ALTO L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>SAN JOSE DE LA ESTRELLA L4</strong> — t: <strong>28.3 min</strong></li><li>Metro 2: <strong>PLAZA PUENTE ALTO L4</strong> — t: <strong>40.1 min</strong></li></ul>
+<iframe src="mapa_V457_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #7f7f7f">
+<h3 style="margin:0">🚙 V470 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 1 | <strong>Estaciones:</strong> LAS TORRES L4</p>
+<p><strong>Tiempo:</strong> 32.2 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 17.1 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: ORTIZ URIBE CECILIA (CAMINO INTERNACIONAL 1430, BLOCK E DPTO, PUENTE ALTO) — t: <strong>0.0 min</strong> — Metro: LAS TORRES L4</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>LAS TORRES L4</strong> — t: <strong>32.2 min</strong></li></ul>
+<iframe src="mapa_V470_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #9edae5">
+<h3 style="margin:0">🚙 V502 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 1 | <strong>Estaciones:</strong> CAL Y CANTO L3</p>
+<p><strong>Tiempo:</strong> 43.7 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 23.2 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: ELOS IBARRA ROGERS IGNACIO (San expedito 02920, PUENTE ALTO) — t: <strong>0.0 min</strong> — Metro: CAL Y CANTO L3</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>CAL Y CANTO L3</strong> — t: <strong>43.7 min</strong></li></ul>
+<iframe src="mapa_V502_2025-10-27_00-57-12.html" width="100%" height="360" frameborder="0"></iframe>
+</div></div></body></html>
